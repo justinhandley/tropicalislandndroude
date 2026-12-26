@@ -37,10 +37,9 @@ Nothing is online yet. Press Ctrl+C to stop.
 The site starts in Justin's GitHub. It has to be in yours before step 3, because the editor saves to
 the repository the site was built from.
 
-1. Accept the **collaborator invitation** GitHub emailed you, then tell Justin.
-2. Justin starts the transfer. GitHub emails you again: **accept the transfer within a day**, or it
-   expires and Justin has to start it again.
-3. Point your copy at its new home, with your GitHub username:
+1. GitHub emails you when Justin starts the transfer. **Accept it within a day**, or it expires and
+   Justin has to start it again.
+2. Point your copy at its new home, with your GitHub username:
 
    ```sh
    gh auth login
