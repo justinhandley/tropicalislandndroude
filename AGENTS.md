@@ -26,11 +26,14 @@ Ndroudé, Comoros. The owner may not be a developer: use plain words.
 
 ## The files
 
-- `src/content/pages/`: `index.json` is French (`/`), then `en.json`, `de.json`, `es.json`. A page is
-  a list of `sections`; change `settings`, leave `id`s alone. A change to the facts in one language
-  belongs in all four.
-- `src/data/site.json`: name, logo, Facebook link. `src/lib/languages.ts`: menu, footer and form
-  messages in each language.
+- `src/content/pages/index.json`: the page, in French. It's a list of `sections`; change `settings`,
+  leave `id`s alone. All four languages share this layout.
+- `src/content/i18n/<en|de|es>/pages/index.json`: the translations. Each text is stored with the French
+  `source` it was made from. When the French changes, update `text` **and** `source` in all three, or
+  the editor marks them out of date.
+- `src/locales.mjs`: the list of languages. PageStack's guide: `docs/build/languages.md` in its docs.
+- `src/data/site.json`: name, logo, Facebook link. `src/i18n.ts`: the menu, footer
+  and form messages in each language.
 - `src/sections/`: the blocks. `schema.ts` is what the editor shows; each `.astro` file draws one.
 - `src/styles/site.css`: all the styling. `public/images/`: photos.
 - PageStack's docs: `node_modules/@pirateandfox/pagestack/docs/`.

@@ -1,4 +1,5 @@
 import { defineConfig } from 'astro/config';
+import { locales } from './src/locales.mjs';
 
 // The editor (PageStack) loads only when asked for: `npm run dev:editor` locally, and `npm run build`
 // for the site on Cloudflare. Compare exact values: $EDITOR is also the shell's text editor.
@@ -18,6 +19,7 @@ export default defineConfig({
         renderer: './src/components/SectionPage.astro',
         sections: './src/sections/index.ts',
         siteName: 'Tropical Island Bungalows',
+        locales,
         auth: deployed ? 'passkey' : 'none',
         storage: deployed ? 'github' : 'local',
         // Saves are commits to `staging`; Publish changes puts them on `main`, the live site.

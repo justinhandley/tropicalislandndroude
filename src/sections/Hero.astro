@@ -1,11 +1,11 @@
 ---
 import type { Node, EditCtx } from "@pirateandfox/pagestack/runtime";
 import { child, fieldAttrs, nodeAttrs } from "@pirateandfox/pagestack/runtime";
-import { languages, type Lang } from "../lib/languages";
-interface Props { node: Node; edit?: EditCtx; lang: Lang }
-const { node, edit, lang } = Astro.props;
+import { words } from "../i18n";
+interface Props { node: Node; edit?: EditCtx; locale?: string }
+const { node, edit, locale } = Astro.props;
 const s = node.settings;
-const t = languages[lang];
+const t = words(locale);
 ---
 <section class="hero" {...nodeAttrs(edit, node)}>
   {s.image?.src && <img class="hero__bg" src={s.image.src} alt={s.image.alt ?? ''} fetchpriority="high" />}

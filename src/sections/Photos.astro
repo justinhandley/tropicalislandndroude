@@ -1,11 +1,11 @@
 ---
 import type { Node, EditCtx } from "@pirateandfox/pagestack/runtime";
 import { child, fieldAttrs, nodeAttrs } from "@pirateandfox/pagestack/runtime";
-import { languages, type Lang } from "../lib/languages";
-interface Props { node: Node; edit?: EditCtx; lang: Lang }
-const { node, edit, lang } = Astro.props;
+import { words } from "../i18n";
+interface Props { node: Node; edit?: EditCtx; locale?: string }
+const { node, edit, locale } = Astro.props;
 const s = node.settings;
-const t = languages[lang];
+const t = words(locale);
 const big = s.enlarge !== false && !edit;
 ---
 <section class:list={['sec', 'photos', `photos--${s.columns || 3}`, s.background === 'grey' && 'sec--grey']} {...nodeAttrs(edit, node)}>

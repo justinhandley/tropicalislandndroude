@@ -1,0 +1,84 @@
+{
+  "strings": {
+    "@title": {
+      "text": "Tropical Island Bungalows – Alojamiento en la playa en las Comoras",
+      "source": "Tropical Island Bungalows – Hébergement à la plage aux Comores"
+    },
+    "@description": {
+      "text": "Bungalows sobre la playa de Ndroudé Mboinkou, en el noreste de Ngazidja (Gran Comora), con un pequeño restaurante y bar, excursiones en barco y buceo.",
+      "source": "Bungalows au bord de la plage de Ndroudé Mboinkou, au nord-est de Ngazidja (Grande Comore), avec un petit restaurant et un bar, des excursions en bateau et de la plongée."
+    },
+    "a101011.title": {
+      "text": "Bungalows Tropical Island",
+      "source": "Bungalows Tropical Island"
+    },
+    "a101011.image.alt": {
+      "text": "La costa y el mar turquesa cerca de Ndroudé",
+      "source": "La côte et la mer turquoise près de Ndroudé"
+    },
+    "a101022.text": {
+      "text": "Alójese en los encantadores bungalows Tropical Island, en la isla de Ngazidja (Gran Comora), en las islas Comoras, África Oriental. Situados en un promontorio con vistas a la magnífica y larga playa de arena de Ndroudé Mboinkou, en el noreste de Ngazidja, estos encantadores bungalows son el lugar ideal para relajarse y disfrutar del ambiente mágico de las «Islas de la Luna».",
+      "source": "Séjournez dans les charmants bungalows Tropical Island sur l’île de Ngazidja (Grande Comore) dans les îles Comores en Afrique de l’Est. Situés sur un promontoire donnant sur la magnifique longue plage de sable de Ndroudé Mboinkou au nord-est de l’île de Ngazidja, ces charmants bungalows sont l’endroit idéal pour se détendre et profiter de l’ambiance magique des ‘Îles de la lune’."
+    },
+    "a101044.image.alt": {
+      "text": "Una bahía turquesa al pie de un promontorio rocoso",
+      "source": "Une baie turquoise au pied d’un promontoire rocheux"
+    },
+    "a101055.image.alt": {
+      "text": "Dos cabras en una amplia playa de arena",
+      "source": "Deux chèvres sur une grande plage de sable"
+    },
+    "a101066.image.alt": {
+      "text": "Una cabaña de madera en el jardín, bajo un baobab",
+      "source": "Une cabane en bois dans le jardin, sous un baobab"
+    },
+    "a101077.text": {
+      "text": "<p>Además de algunas habitaciones, encontrará un pequeño restaurante y un bar que ofrecen marisco fresco y otros platos tradicionales comorenses. Se pueden organizar excursiones en barco y de buceo para ver de cerca el magnífico litoral y el gran arrecife de coral que bordea la playa principal.</p><p>La increíble «Cadena de Dragones» de Ivoini se encuentra justo a la vuelta del promontorio y es un lugar fascinante para pasear y contemplar las extraordinarias formaciones rocosas que se adentran en el mar.</p><p>A pocos minutos a pie de los bungalows se encuentra el pueblo de pescadores de Ndroudé, donde la comunidad le recibirá como a un amigo.</p>",
+      "source": "<p>En plus de quelques chambres, vous trouverez un petit restaurant et un bar proposant des fruits de mer frais et d’autres plats traditionnels comoriens. Il est possible d’organiser des excursions en bateau et de plongée pour voir de près le magnifique littoral et le grand récif de corail bordant la plage principale.</p><p>Les incroyables ‘Chaîne de Dragons’ d’Ivoini se trouvent juste au coin du promontoire et constituent un endroit fascinant pour se promener et voir les incroyables formations rocheuses qui s’avancent dans la mer.</p><p>A quelques minutes à pied des bungalows se trouve le village de pêcheurs de Ndroudé où vous serez accueillis dans la communauté comme un ami.</p>"
+    },
+    "a101077.image.alt": {
+      "text": "Una fiesta del pueblo al aire libre bajo un gran baobab",
+      "source": "Une fête villageoise en plein air, sous un grand baobab"
+    },
+    "a101099.image.alt": {
+      "text": "El gran baobab y los edificios junto al mar",
+      "source": "Le grand baobab et les bâtiments au bord de la mer"
+    },
+    "a1010aa.image.alt": {
+      "text": "Una terraza a la sombra entre las rocas, frente al mar",
+      "source": "Une terrasse ombragée au milieu des rochers, face à la mer"
+    },
+    "a1010bb.image.alt": {
+      "text": "Un bungalow azul con techo de paja, cerca de la playa",
+      "source": "Un bungalow bleu au toit de chaume, près de la plage"
+    },
+    "a1010cc.image.alt": {
+      "text": "Pasajeros en una excursión en barco",
+      "source": "Des passagers lors d’une sortie en bateau"
+    },
+    "a1010dd.title": {
+      "text": "Contáctenos si desea más información",
+      "source": "Contactez-nous si vous souhaitez plus d’informations"
+    },
+    "a1010dd.name": {
+      "text": "Su nombre",
+      "source": "Votre Nom"
+    },
+    "a1010dd.email": {
+      "text": "Correo electrónico",
+      "source": "Adresse e-mail"
+    },
+    "a1010dd.message": {
+      "text": "Mensaje",
+      "source": "Message"
+    },
+    "a1010dd.button": {
+      "text": "Enviar mi solicitud",
+      "source": "Envoyer Ma Demande"
+    },
+    "a1010dd.success": {
+      "text": "¡Gracias! Su mensaje ha sido enviado.",
+      "source": "Merci ! Votre message a bien été envoyé."
+    }
+  }
+}

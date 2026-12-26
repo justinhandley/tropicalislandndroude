@@ -95,10 +95,16 @@ In the Cloudflare dashboard: **Workers & Pages** → **tropicalislandndroude** �
    screens: **Create GitHub App**, then install it on **only** this repository. Do this soon after
    step 3.
 2. **Read all four languages.** French is the original text. English, German and Spanish are new
-   translations that nobody at the bungalows has checked yet.
+   translations that nobody at the bungalows has checked yet. Correct them in the editor under
+   **Translations**, which shows each French text beside its translation. If you change the French
+   later, that screen lists the translations that are now out of date.
 3. Make a small change, **Save**, then **Publish changes**. It's live in a minute or two.
 4. Send yourself a message with the contact form. It appears in the editor under the bell → **Open
    the inbox**.
+
+Visitors get the site in their browser's language on their first visit, and French if it isn't one of
+the four. If they pick another from the menu, the site remembers it. To see it as a new visitor, use a
+private window.
 
 Things to decide while you're there:
 

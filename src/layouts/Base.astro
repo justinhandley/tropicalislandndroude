@@ -3,28 +3,29 @@
 import '@fontsource-variable/open-sans';
 import '../styles/site.css';
 import siteFile from '../data/site.json';
-import { liveGlobal } from '@pirateandfox/pagestack/live';
-import { languages, type Lang } from '../lib/languages';
-import Flag from '../components/Flag.astro';
-interface Props { title: string; description?: string; image?: string; lang?: Lang; noindex?: boolean }
-const { title, description, image, lang = 'fr', noindex = false } = Astro.props;
-const site = await liveGlobal('site', siteFile);
-const t = languages[lang];
-const all = Object.entries(languages) as [Lang, (typeof languages)[Lang]][];
+import type { Version } from '@pirateandfox/pagestack/i18n';
+import LanguageHead from '@pirateandfox/pagestack/LanguageHead.astro';
+import LanguageSwitcher from '@pirateandfox/pagestack/LanguageSwitcher.astro';
+import { i18n, words } from '../i18n';
+interface Props { title: string; description?: string; image?: string; locale?: string; versions?: Version[]; noindex?: boolean }
+const { title, description, image, locale = i18n.locales.default, noindex = false } = Astro.props;
 const here = Astro.url.pathname.replace(/\/?$/, '/');
+const versions = Astro.props.versions ?? (await i18n.versions(here, locale));
+const site = await i18n.global('site', siteFile, locale);
+const home = await i18n.url('/', locale);
+const t = words(locale);
+const language = i18n.locales.list.find((l) => l.code === locale)?.label ?? locale;
 const abs = (p: string) => new URL(p, Astro.site).href;
-const isHome = all.some(([, l]) => l.home === here);
 ---
 <!doctype html>
-<html lang={lang} data-sending={t.sending} data-failed={t.failed} data-close={t.close} data-prev={t.prev} data-next={t.next}>
+<html lang={locale} dir={i18n.dir(locale)} data-sending={t.sending} data-failed={t.failed} data-close={t.close} data-prev={t.prev} data-next={t.next}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title}</title>
     {description && <meta name="description" content={description} />}
     {noindex ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={abs(here)} />}
-    {isHome && all.map(([code, l]) => <link rel="alternate" hreflang={code} href={abs(l.home)} />)}
-    {isHome && <link rel="alternate" hreflang="x-default" href={abs('/')} />}
+    <LanguageHead versions={versions} main={i18n.locales.default} />
     <meta property="og:title" content={title} />
     {description && <meta property="og:description" content={description} />}
     {image && <meta property="og:image" content={abs(image)} />}
@@ -37,12 +38,10 @@ const isHome = all.some(([, l]) => l.home === here);
     <header class="header">
       <div class="header__inner">
         <details class="langs">
-          <summary aria-label={`${t.choose}: ${t.name}`}><Flag lang={lang} /> {t.label}<svg class="langs__v" viewBox="0 0 10 6" width="9" height="6" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.6" d="m1 1 4 4 4-4" /></svg></summary>
-          <ul>
-            {all.map(([code, l]) => <li><a href={l.home} hreflang={code} lang={code} aria-current={code === lang ? 'true' : undefined}><Flag lang={code} /> {l.name}</a></li>)}
-          </ul>
+          <summary aria-label={`${t.choose}: ${language}`}><span class="flag" data-flag={locale}></span> {locale.toUpperCase()}<svg class="langs__v" viewBox="0 0 10 6" width="9" height="6" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.6" d="m1 1 4 4 4-4" /></svg></summary>
+          <LanguageSwitcher versions={versions} label={t.choose} />
         </details>
-        <a class="logo" href={t.home}><img src={site.logo.src} alt={site.logo.alt || site.name} width="200" height="200" /></a>
+        <a class="logo" href={home}><img src={site.logo.src} alt={site.logo.alt || site.name} width="200" height="200" /></a>
       </div>
     </header>
     <main id="main"><slot /></main>

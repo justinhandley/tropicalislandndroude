@@ -1,11 +1,9 @@
 ---
 import type { Node, EditCtx } from "@pirateandfox/pagestack/runtime";
 import { child, fieldAttrs, nodeAttrs } from "@pirateandfox/pagestack/runtime";
-import { languages, type Lang } from "../lib/languages";
-interface Props { node: Node; edit?: EditCtx; lang: Lang }
-const { node, edit, lang } = Astro.props;
+interface Props { node: Node; edit?: EditCtx; locale?: string }
+const { node, edit, locale } = Astro.props;
 const s = node.settings;
-const t = languages[lang];
 // Posts to PageStack, which saves the message in the editor's Inbox, then emails it if email is set
 // up (Editor settings). site.ts sends it in place; without JavaScript it lands on /merci/.
 import siteFile from '../data/site.json';
@@ -19,7 +17,7 @@ const id = (n: string) => `${n}-${node.id}`;
   <div class="contact__col">
     <h2 {...fieldAttrs(edit, 'title', 'text')} set:html={s.title} />
     <form action="/api/pagestack/form" method="post" data-form>
-      <input type="hidden" name="_form" value={`Contact (${t.label})`} />
+      <input type="hidden" name="_form" value={`Contact (${(locale ?? 'fr').toUpperCase()})`} />
       <input type="hidden" name="_page" value={Astro.url.pathname} />
       <input type="hidden" name="_next" value="/merci/" />
       <input type="hidden" name="_labels" value={labels} />
@@ -32,7 +30,7 @@ const id = (n: string) => `${n}-${node.id}`;
       <input id={id('email')} name="email" type="email" placeholder={s.email} autocomplete="email" maxlength="200" required />
       <label class="sr" for={id('message')}>{s.message}</label>
       <textarea id={id('message')} name="message" placeholder={s.message} maxlength="5000" required></textarea>
-      {turnstile && <div class="cf-turnstile" data-sitekey={site.turnstileSiteKey} data-language={lang}></div>}
+      {turnstile && <div class="cf-turnstile" data-sitekey={site.turnstileSiteKey} data-language={locale}></div>}
       <div class="contact__foot"><p class="contact__status" role="status"></p><button type="submit" {...fieldAttrs(edit, 'button', 'text')} set:html={s.button} /></div>
     </form>
     <p class="contact__done" hidden tabindex="-1">{s.success}</p>

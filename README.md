@@ -9,5 +9,5 @@ and edited in the browser with [PageStack](https://pagestack.dev).
 | Command | |
 |---|---|
 | `npm run dev:editor` | The site and editor on your computer: `localhost:4321` and `/edit` |
-| `npm test` | Checks the four pages' content files |
+| `npm test` | Checks the content files |
 | `npm run build` | The build Cloudflare runs (needs a GitHub remote) |
