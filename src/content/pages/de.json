@@ -1,0 +1,143 @@
+{
+  "title": "Tropical Island Bungalows – Unterkunft am Strand auf den Komoren",
+  "description": "Bungalows über dem Strand von Ndroudé Mboinkou im Nordosten von Ngazidja (Grande Comore), mit kleinem Restaurant und Bar, Bootsausflügen und Tauchen.",
+  "layout": {
+    "lang": "de"
+  },
+  "sections": [
+    {
+      "id": "a103011",
+      "type": "hero",
+      "settings": {
+        "title": "Tropical Island Bungalows",
+        "image": {
+          "src": "/images/ndroude-coast.jpg",
+          "alt": "Die Küste und das türkisfarbene Meer bei Ndroudé"
+        }
+      }
+    },
+    {
+      "id": "a103022",
+      "type": "intro",
+      "settings": {
+        "text": "Übernachten Sie in den charmanten Tropical-Island-Bungalows auf der Insel Ngazidja (Grande Comore) auf den Komoren in Ostafrika. Auf einer Landzunge mit Blick auf den herrlichen, langen Sandstrand von Ndroudé Mboinkou im Nordosten von Ngazidja gelegen, sind diese charmanten Bungalows der ideale Ort, um sich zu entspannen und die magische Atmosphäre der ‚Inseln des Mondes‘ zu genießen."
+      }
+    },
+    {
+      "id": "a103033",
+      "type": "photos",
+      "settings": {
+        "columns": "3",
+        "enlarge": true,
+        "background": "white"
+      },
+      "blocks": [
+        {
+          "id": "a103044",
+          "type": "photo",
+          "settings": {
+            "image": {
+              "src": "/images/turquoise-bay.jpg",
+              "alt": "Eine türkisfarbene Bucht unterhalb einer felsigen Landzunge"
+            }
+          }
+        },
+        {
+          "id": "a103055",
+          "type": "photo",
+          "settings": {
+            "image": {
+              "src": "/images/beach-goats.jpg",
+              "alt": "Zwei Ziegen an einem weiten Sandstrand"
+            }
+          }
+        },
+        {
+          "id": "a103066",
+          "type": "photo",
+          "settings": {
+            "image": {
+              "src": "/images/garden-hut.jpg",
+              "alt": "Eine Holzhütte im Garten unter einem Baobab"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "a103077",
+      "type": "image-text",
+      "settings": {
+        "text": "<p>Neben einigen Zimmern finden Sie hier ein kleines Restaurant und eine Bar mit frischen Meeresfrüchten und anderen traditionellen komorischen Gerichten. Auf Wunsch lassen sich Boots- und Tauchausflüge organisieren, bei denen Sie die herrliche Küste und das große Korallenriff vor dem Hauptstrand aus nächster Nähe erleben.</p><p>Die unglaubliche ‚Drachenkette‘ von Ivoini liegt gleich hinter der Landzunge. Sie ist ein faszinierender Ort für einen Spaziergang zu den außergewöhnlichen Felsformationen, die ins Meer hineinragen.</p><p>Nur wenige Gehminuten von den Bungalows entfernt liegt das Fischerdorf Ndroudé, wo Sie in der Gemeinschaft wie ein Freund aufgenommen werden.</p>",
+        "image": {
+          "src": "/images/village-celebration.jpg",
+          "alt": "Ein Dorffest im Freien unter einem großen Baobab"
+        },
+        "background": "grey"
+      }
+    },
+    {
+      "id": "a103088",
+      "type": "photos",
+      "settings": {
+        "columns": "4",
+        "enlarge": true,
+        "background": "grey"
+      },
+      "blocks": [
+        {
+          "id": "a103099",
+          "type": "photo",
+          "settings": {
+            "image": {
+              "src": "/images/baobab.jpg",
+              "alt": "Der große Baobab und die Gebäude am Meer"
+            }
+          }
+        },
+        {
+          "id": "a1030aa",
+          "type": "photo",
+          "settings": {
+            "image": {
+              "src": "/images/terrace.jpg",
+              "alt": "Eine schattige Terrasse zwischen den Felsen mit Blick aufs Meer"
+            }
+          }
+        },
+        {
+          "id": "a1030bb",
+          "type": "photo",
+          "settings": {
+            "image": {
+              "src": "/images/blue-bungalow.jpg",
+              "alt": "Ein blauer Bungalow mit Strohdach in Strandnähe"
+            }
+          }
+        },
+        {
+          "id": "a1030cc",
+          "type": "photo",
+          "settings": {
+            "image": {
+              "src": "/images/boat-trip.jpg",
+              "alt": "Passagiere bei einem Bootsausflug"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "a1030dd",
+      "type": "contact",
+      "settings": {
+        "title": "Kontaktieren Sie uns, wenn Sie weitere Informationen wünschen",
+        "name": "Ihr Name",
+        "email": "E-Mail-Adresse",
+        "message": "Nachricht",
+        "button": "Anfrage senden",
+        "success": "Vielen Dank! Ihre Nachricht wurde gesendet."
+      }
+    }
+  ]
+}

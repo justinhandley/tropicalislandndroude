@@ -1,0 +1,143 @@
+{
+  "title": "Tropical Island Bungalows – Beach accommodation in the Comoros",
+  "description": "Bungalows above Ndroudé Mboinkou beach in the north-east of Ngazidja (Grande Comore), with a small restaurant and bar, boat trips and diving.",
+  "layout": {
+    "lang": "en"
+  },
+  "sections": [
+    {
+      "id": "a102011",
+      "type": "hero",
+      "settings": {
+        "title": "Tropical Island Bungalows",
+        "image": {
+          "src": "/images/ndroude-coast.jpg",
+          "alt": "The coast and turquoise sea near Ndroudé"
+        }
+      }
+    },
+    {
+      "id": "a102022",
+      "type": "intro",
+      "settings": {
+        "text": "Stay in the charming Tropical Island bungalows on the island of Ngazidja (Grande Comore) in the Comoros, East Africa. Set on a headland overlooking the long and beautiful sandy beach of Ndroudé Mboinkou, in the north-east of Ngazidja, these charming bungalows are the ideal place to relax and enjoy the magical atmosphere of the ‘Islands of the Moon’."
+      }
+    },
+    {
+      "id": "a102033",
+      "type": "photos",
+      "settings": {
+        "columns": "3",
+        "enlarge": true,
+        "background": "white"
+      },
+      "blocks": [
+        {
+          "id": "a102044",
+          "type": "photo",
+          "settings": {
+            "image": {
+              "src": "/images/turquoise-bay.jpg",
+              "alt": "A turquoise bay below a rocky headland"
+            }
+          }
+        },
+        {
+          "id": "a102055",
+          "type": "photo",
+          "settings": {
+            "image": {
+              "src": "/images/beach-goats.jpg",
+              "alt": "Two goats on a wide sandy beach"
+            }
+          }
+        },
+        {
+          "id": "a102066",
+          "type": "photo",
+          "settings": {
+            "image": {
+              "src": "/images/garden-hut.jpg",
+              "alt": "A wooden hut in the garden, under a baobab tree"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "a102077",
+      "type": "image-text",
+      "settings": {
+        "text": "<p>As well as a few rooms, you will find a small restaurant and bar serving fresh seafood and other traditional Comorian dishes. Boat trips and diving can be arranged, so you can see the beautiful coastline and the great coral reef off the main beach up close.</p><p>The incredible ‘Dragon Chain’ of Ivoini is just around the headland, and is a fascinating place to walk and see the extraordinary rock formations that reach out into the sea.</p><p>A few minutes’ walk from the bungalows is the fishing village of Ndroudé, where you will be welcomed into the community as a friend.</p>",
+        "image": {
+          "src": "/images/village-celebration.jpg",
+          "alt": "An open-air village celebration under a large baobab tree"
+        },
+        "background": "grey"
+      }
+    },
+    {
+      "id": "a102088",
+      "type": "photos",
+      "settings": {
+        "columns": "4",
+        "enlarge": true,
+        "background": "grey"
+      },
+      "blocks": [
+        {
+          "id": "a102099",
+          "type": "photo",
+          "settings": {
+            "image": {
+              "src": "/images/baobab.jpg",
+              "alt": "The large baobab and the buildings beside the sea"
+            }
+          }
+        },
+        {
+          "id": "a1020aa",
+          "type": "photo",
+          "settings": {
+            "image": {
+              "src": "/images/terrace.jpg",
+              "alt": "A shaded terrace among the rocks, facing the sea"
+            }
+          }
+        },
+        {
+          "id": "a1020bb",
+          "type": "photo",
+          "settings": {
+            "image": {
+              "src": "/images/blue-bungalow.jpg",
+              "alt": "A blue bungalow with a thatched roof, near the beach"
+            }
+          }
+        },
+        {
+          "id": "a1020cc",
+          "type": "photo",
+          "settings": {
+            "image": {
+              "src": "/images/boat-trip.jpg",
+              "alt": "Passengers on a boat trip"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "a1020dd",
+      "type": "contact",
+      "settings": {
+        "title": "Contact us if you would like more information",
+        "name": "Your name",
+        "email": "Email address",
+        "message": "Message",
+        "button": "Send my request",
+        "success": "Thank you! Your message has been sent."
+      }
+    }
+  ]
+}

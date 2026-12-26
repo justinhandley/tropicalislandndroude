@@ -1,0 +1,23 @@
+{
+  "name": "tropicalislandndroude",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Tropical Island Bungalows, Ndroudé, Comoros: an Astro site edited with PageStack.",
+  "scripts": {
+    "dev": "astro dev",
+    "dev:editor": "cross-env EDITOR=dev astro dev",
+    "build": "cross-env EDITOR=1 astro build",
+    "deploy": "wrangler deploy",
+    "test": "node --test test/pages.test.mjs"
+  },
+  "dependencies": {
+    "@astrojs/cloudflare": "14.4.6",
+    "@fontsource-variable/open-sans": "^5.2.0",
+    "@pirateandfox/pagestack": "0.1.0-beta.32",
+    "astro": "^7.4.7",
+    "cross-env": "^10.0.0",
+    "wrangler": "^4.173.0"
+  },
+  "engines": { "node": ">=22.23.4" }
+}

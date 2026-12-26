@@ -1,0 +1,16 @@
+---
+// PageStack's renderer: draws one page (src/content/pages/<slug>.json).
+import type { PageDoc } from '@pirateandfox/pagestack/runtime';
+import { rootEdit, withDefaults } from '@pirateandfox/pagestack/runtime';
+import Base from '../layouts/Base.astro';
+import { components } from '../sections/components';
+import { schemas } from '../sections/schema';
+import { langOf } from '../lib/languages';
+interface Props { page: PageDoc; editing?: boolean }
+const { page, editing = false } = Astro.props;
+const lang = langOf(page.layout?.lang);
+const hero = page.sections.find((n) => n.type === 'hero')?.settings.image?.src;
+---
+<Base title={page.title} description={page.description} lang={lang} image={hero}>
+  {page.sections.map((n, i) => { const Block = components[n.type]; return Block ? <Block node={withDefaults(n, schemas[n.type as keyof typeof schemas])} edit={rootEdit(editing, i)} lang={lang} /> : null; })}
+</Base>

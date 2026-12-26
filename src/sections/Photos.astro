@@ -1,0 +1,17 @@
+---
+import type { Node, EditCtx } from "@pirateandfox/pagestack/runtime";
+import { child, fieldAttrs, nodeAttrs } from "@pirateandfox/pagestack/runtime";
+import { languages, type Lang } from "../lib/languages";
+interface Props { node: Node; edit?: EditCtx; lang: Lang }
+const { node, edit, lang } = Astro.props;
+const s = node.settings;
+const t = languages[lang];
+const big = s.enlarge !== false && !edit;
+---
+<section class:list={['sec', 'photos', `photos--${s.columns || 3}`, s.background === 'grey' && 'sec--grey']} {...nodeAttrs(edit, node)}>
+  <ul class="wrap photos__grid" data-lightbox={big ? '' : undefined}>
+    {(node.blocks ?? []).map((b, i) => { const e = child(edit, i); const img = b.settings.image ?? {}; const pic = <img src={img.src} alt={img.alt ?? ''} loading="lazy" {...fieldAttrs(e, 'image', 'image')} />; return (
+      <li {...nodeAttrs(e, b)}>{big && img.src ? <a href={img.src} aria-label={`${t.photo}: ${img.alt ?? ''}`}>{pic}</a> : pic}</li>
+    ); })}
+  </ul>
+</section>

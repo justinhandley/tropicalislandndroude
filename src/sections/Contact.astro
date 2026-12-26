@@ -1,0 +1,41 @@
+---
+import type { Node, EditCtx } from "@pirateandfox/pagestack/runtime";
+import { child, fieldAttrs, nodeAttrs } from "@pirateandfox/pagestack/runtime";
+import { languages, type Lang } from "../lib/languages";
+interface Props { node: Node; edit?: EditCtx; lang: Lang }
+const { node, edit, lang } = Astro.props;
+const s = node.settings;
+const t = languages[lang];
+// Posts to PageStack, which saves the message in the editor's Inbox, then emails it if email is set
+// up (Editor settings). site.ts sends it in place; without JavaScript it lands on /merci/.
+import siteFile from '../data/site.json';
+import { liveGlobal } from '@pirateandfox/pagestack/live';
+const site = await liveGlobal('site', siteFile);
+const labels = JSON.stringify({ name: s.name, email: s.email, message: s.message });
+const turnstile = site.turnstileSiteKey && !edit;
+const id = (n: string) => `${n}-${node.id}`;
+---
+<section class="sec contact" id="contact" {...nodeAttrs(edit, node)}>
+  <div class="contact__col">
+    <h2 {...fieldAttrs(edit, 'title', 'text')} set:html={s.title} />
+    <form action="/api/pagestack/form" method="post" data-form>
+      <input type="hidden" name="_form" value={`Contact (${t.label})`} />
+      <input type="hidden" name="_page" value={Astro.url.pathname} />
+      <input type="hidden" name="_next" value="/merci/" />
+      <input type="hidden" name="_labels" value={labels} />
+      <input type="hidden" name="_email" value="email" />
+      <input type="hidden" name="_t" value="" />
+      <div class="hp" aria-hidden="true"><label>Leave this empty <input type="text" name="website_url" tabindex="-1" autocomplete="off" /></label></div>
+      <label class="sr" for={id('name')}>{s.name}</label>
+      <input id={id('name')} name="name" type="text" placeholder={s.name} autocomplete="name" maxlength="200" required />
+      <label class="sr" for={id('email')}>{s.email}</label>
+      <input id={id('email')} name="email" type="email" placeholder={s.email} autocomplete="email" maxlength="200" required />
+      <label class="sr" for={id('message')}>{s.message}</label>
+      <textarea id={id('message')} name="message" placeholder={s.message} maxlength="5000" required></textarea>
+      {turnstile && <div class="cf-turnstile" data-sitekey={site.turnstileSiteKey} data-language={lang}></div>}
+      <div class="contact__foot"><p class="contact__status" role="status"></p><button type="submit" {...fieldAttrs(edit, 'button', 'text')} set:html={s.button} /></div>
+    </form>
+    <p class="contact__done" hidden tabindex="-1">{s.success}</p>
+  </div>
+</section>
+{turnstile && <script is:inline src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>}

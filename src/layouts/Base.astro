@@ -1,0 +1,57 @@
+---
+// The frame around every page: header with the language menu and logo, footer.
+import '@fontsource-variable/open-sans';
+import '../styles/site.css';
+import siteFile from '../data/site.json';
+import { liveGlobal } from '@pirateandfox/pagestack/live';
+import { languages, type Lang } from '../lib/languages';
+import Flag from '../components/Flag.astro';
+interface Props { title: string; description?: string; image?: string; lang?: Lang; noindex?: boolean }
+const { title, description, image, lang = 'fr', noindex = false } = Astro.props;
+const site = await liveGlobal('site', siteFile);
+const t = languages[lang];
+const all = Object.entries(languages) as [Lang, (typeof languages)[Lang]][];
+const here = Astro.url.pathname.replace(/\/?$/, '/');
+const abs = (p: string) => new URL(p, Astro.site).href;
+const isHome = all.some(([, l]) => l.home === here);
+---
+<!doctype html>
+<html lang={lang} data-sending={t.sending} data-failed={t.failed} data-close={t.close} data-prev={t.prev} data-next={t.next}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    {description && <meta name="description" content={description} />}
+    {noindex ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={abs(here)} />}
+    {isHome && all.map(([code, l]) => <link rel="alternate" hreflang={code} href={abs(l.home)} />)}
+    {isHome && <link rel="alternate" hreflang="x-default" href={abs('/')} />}
+    <meta property="og:title" content={title} />
+    {description && <meta property="og:description" content={description} />}
+    {image && <meta property="og:image" content={abs(image)} />}
+    <meta property="og:type" content="website" />
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    <link rel="apple-touch-icon" href="/favicon.png" />
+  </head>
+  <body>
+    <a class="skip" href="#main">{t.skip}</a>
+    <header class="header">
+      <div class="header__inner">
+        <details class="langs">
+          <summary aria-label={`${t.choose}: ${t.name}`}><Flag lang={lang} /> {t.label}<svg class="langs__v" viewBox="0 0 10 6" width="9" height="6" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.6" d="m1 1 4 4 4-4" /></svg></summary>
+          <ul>
+            {all.map(([code, l]) => <li><a href={l.home} hreflang={code} lang={code} aria-current={code === lang ? 'true' : undefined}><Flag lang={code} /> {l.name}</a></li>)}
+          </ul>
+        </details>
+        <a class="logo" href={t.home}><img src={site.logo.src} alt={site.logo.alt || site.name} width="200" height="200" /></a>
+      </div>
+    </header>
+    <main id="main"><slot /></main>
+    <footer class="footer">
+      <div class="footer__inner">
+        <p>Copyright © {new Date().getFullYear()} {site.name}. {t.rights}</p>
+        {site.facebook && <a href={site.facebook} aria-label="Facebook"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path fill="currentColor" d="M14 24V13h3.7l.6-4.3H14V6c0-1.2.4-2.1 2.2-2.1h2.3V.2C18.100.1 16.700 0 15.200 0 11.900 0 9.600 2 9.600 5.700v3H6V13h3.600v11z" /></svg></a>}
+      </div>
+    </footer>
+    <script>import '../scripts/site.ts';</script>
+  </body>
+</html>

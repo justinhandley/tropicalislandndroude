@@ -1,0 +1,143 @@
+{
+  "title": "Tropical Island Bungalows – Hébergement à la plage aux Comores",
+  "description": "Bungalows au bord de la plage de Ndroudé Mboinkou, au nord-est de Ngazidja (Grande Comore), avec un petit restaurant et un bar, des excursions en bateau et de la plongée.",
+  "layout": {
+    "lang": "fr"
+  },
+  "sections": [
+    {
+      "id": "a101011",
+      "type": "hero",
+      "settings": {
+        "title": "Bungalows Tropical Island",
+        "image": {
+          "src": "/images/ndroude-coast.jpg",
+          "alt": "La côte et la mer turquoise près de Ndroudé"
+        }
+      }
+    },
+    {
+      "id": "a101022",
+      "type": "intro",
+      "settings": {
+        "text": "Séjournez dans les charmants bungalows Tropical Island sur l’île de Ngazidja (Grande Comore) dans les îles Comores en Afrique de l’Est. Situés sur un promontoire donnant sur la magnifique longue plage de sable de Ndroudé Mboinkou au nord-est de l’île de Ngazidja, ces charmants bungalows sont l’endroit idéal pour se détendre et profiter de l’ambiance magique des ‘Îles de la lune’."
+      }
+    },
+    {
+      "id": "a101033",
+      "type": "photos",
+      "settings": {
+        "columns": "3",
+        "enlarge": true,
+        "background": "white"
+      },
+      "blocks": [
+        {
+          "id": "a101044",
+          "type": "photo",
+          "settings": {
+            "image": {
+              "src": "/images/turquoise-bay.jpg",
+              "alt": "Une baie turquoise au pied d’un promontoire rocheux"
+            }
+          }
+        },
+        {
+          "id": "a101055",
+          "type": "photo",
+          "settings": {
+            "image": {
+              "src": "/images/beach-goats.jpg",
+              "alt": "Deux chèvres sur une grande plage de sable"
+            }
+          }
+        },
+        {
+          "id": "a101066",
+          "type": "photo",
+          "settings": {
+            "image": {
+              "src": "/images/garden-hut.jpg",
+              "alt": "Une cabane en bois dans le jardin, sous un baobab"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "a101077",
+      "type": "image-text",
+      "settings": {
+        "text": "<p>En plus de quelques chambres, vous trouverez un petit restaurant et un bar proposant des fruits de mer frais et d’autres plats traditionnels comoriens. Il est possible d’organiser des excursions en bateau et de plongée pour voir de près le magnifique littoral et le grand récif de corail bordant la plage principale.</p><p>Les incroyables ‘Chaîne de Dragons’ d’Ivoini se trouvent juste au coin du promontoire et constituent un endroit fascinant pour se promener et voir les incroyables formations rocheuses qui s’avancent dans la mer.</p><p>A quelques minutes à pied des bungalows se trouve le village de pêcheurs de Ndroudé où vous serez accueillis dans la communauté comme un ami.</p>",
+        "image": {
+          "src": "/images/village-celebration.jpg",
+          "alt": "Une fête villageoise en plein air, sous un grand baobab"
+        },
+        "background": "grey"
+      }
+    },
+    {
+      "id": "a101088",
+      "type": "photos",
+      "settings": {
+        "columns": "4",
+        "enlarge": true,
+        "background": "grey"
+      },
+      "blocks": [
+        {
+          "id": "a101099",
+          "type": "photo",
+          "settings": {
+            "image": {
+              "src": "/images/baobab.jpg",
+              "alt": "Le grand baobab et les bâtiments au bord de la mer"
+            }
+          }
+        },
+        {
+          "id": "a1010aa",
+          "type": "photo",
+          "settings": {
+            "image": {
+              "src": "/images/terrace.jpg",
+              "alt": "Une terrasse ombragée au milieu des rochers, face à la mer"
+            }
+          }
+        },
+        {
+          "id": "a1010bb",
+          "type": "photo",
+          "settings": {
+            "image": {
+              "src": "/images/blue-bungalow.jpg",
+              "alt": "Un bungalow bleu au toit de chaume, près de la plage"
+            }
+          }
+        },
+        {
+          "id": "a1010cc",
+          "type": "photo",
+          "settings": {
+            "image": {
+              "src": "/images/boat-trip.jpg",
+              "alt": "Des passagers lors d’une sortie en bateau"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "a1010dd",
+      "type": "contact",
+      "settings": {
+        "title": "Contactez-nous si vous souhaitez plus d’informations",
+        "name": "Votre Nom",
+        "email": "Adresse e-mail",
+        "message": "Message",
+        "button": "Envoyer Ma Demande",
+        "success": "Merci ! Votre message a bien été envoyé."
+      }
+    }
+  ]
+}

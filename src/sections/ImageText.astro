@@ -1,0 +1,15 @@
+---
+import type { Node, EditCtx } from "@pirateandfox/pagestack/runtime";
+import { child, fieldAttrs, nodeAttrs } from "@pirateandfox/pagestack/runtime";
+import { languages, type Lang } from "../lib/languages";
+interface Props { node: Node; edit?: EditCtx; lang: Lang }
+const { node, edit, lang } = Astro.props;
+const s = node.settings;
+const t = languages[lang];
+---
+<section class:list={['sec', 'image-text', s.background === 'grey' && 'sec--grey']} {...nodeAttrs(edit, node)}>
+  <div class="wrap image-text__grid">
+    <div>{(s.image?.src || edit) && <img src={s.image?.src} alt={s.image?.alt ?? ''} loading="lazy" {...fieldAttrs(edit, 'image', 'image')} />}</div>
+    <div class="rich" {...fieldAttrs(edit, 'text', 'richtext')} set:html={s.text} />
+  </div>
+</section>

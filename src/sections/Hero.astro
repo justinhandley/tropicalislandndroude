@@ -1,0 +1,15 @@
+---
+import type { Node, EditCtx } from "@pirateandfox/pagestack/runtime";
+import { child, fieldAttrs, nodeAttrs } from "@pirateandfox/pagestack/runtime";
+import { languages, type Lang } from "../lib/languages";
+interface Props { node: Node; edit?: EditCtx; lang: Lang }
+const { node, edit, lang } = Astro.props;
+const s = node.settings;
+const t = languages[lang];
+---
+<section class="hero" {...nodeAttrs(edit, node)}>
+  {s.image?.src && <img class="hero__bg" src={s.image.src} alt={s.image.alt ?? ''} fetchpriority="high" />}
+  <h1 {...fieldAttrs(edit, 'title', 'text')} set:html={s.title} />
+  <a class="hero__down" href={`#after-${node.id}`} aria-label={t.more}><svg viewBox="0 0 44 44" width="43" height="43" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.6"><circle cx="22" cy="22" r="20" /><path d="m12.500 18.500 9.500 9.500 9.500-9.500" /></g></svg></a>
+</section>
+<span id={`after-${node.id}`} class="anchor"></span>
